@@ -1,0 +1,138 @@
+/* Paleta de colores */
+    :root {
+      --miel-clara: #f4d03f;
+      --miel-oscura: #b8950d;
+      --verde-bosque: #1e4620;
+      --verde-medio: #388e3c;
+      --blanco-floral: #fff3b0;
+      --cafe-tierra: #4e342e;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--miel-clara);
+      color: var(--cafe-tierra);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--verde-bosque);
+      color: white;
+      padding: 2rem 5%;
+      text-align: center;
+      position: relative;
+    }
+
+    .logo {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: var(--miel-clara);
+      margin: 0;
+    }
+
+    .tagline {
+      font-style: italic;
+      color: var(--blanco-floral);
+      margin: 0.5rem 0 0;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      background-color: var(--verde-medio);
+      padding: 1rem 5%;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 3rem 5%;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text h1 {
+      color: var(--verde-bosque);
+      font-size: 2.2rem;
+    }
+
+    .hero-text p {
+      font-size: 1.1rem;
+      color: var(--cafe-tierra);
+    }
+
+    .hero-img {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .hero-img img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .features {
+      background-color: var(--blanco-floral);
+      padding: 3rem 5%;
+      text-align: center;
+    }
+
+    .features h2 {
+      color: var(--verde-bosque);
+      margin-bottom: 1.5rem;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-left: 4px solid var(--miel-oscura);
+    }
+
+    footer {
+      background-color: var(--verde-bosque);
+      color: var(--blanco-floral);
+      text-align: center;
+      padding: 2rem 5%;
+      margin-top: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--miel-oscura);
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 1rem;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: var(--verde-medio);
+    }
